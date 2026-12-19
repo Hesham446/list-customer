@@ -111,7 +111,7 @@
   .sm-msg{direction:rtl;text-align:right;font-family:'Marhey',sans-serif;color:var(--navy);
     font-size:clamp(15px,2.1vh,21px);line-height:1.75;padding:62px 24px 64px;overflow-y:auto;flex:1;position:relative;z-index:2}
   .sm-msg p{margin:0 0 .55em}
-  .sm-msg .sign{font-family:'Caveat',cursive;font-weight:700;font-size:1.5em;text-align:left;direction:ltr;color:var(--pink);margin-top:.2em}
+  .sm-msg .sign{font-family:'Marhey',sans-serif;font-weight:700;font-size:1.1em;text-align:left;color:var(--pink);margin-top:.2em}
   .sm-emo{position:absolute;font-size:clamp(22px,3.2vh,34px);z-index:1;pointer-events:none;will-change:transform}
   .sm-close{position:absolute;top:10px;left:10px;z-index:3;border:0;background:var(--navy);color:#fff;
     width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer;line-height:34px;padding:0}
@@ -1179,7 +1179,7 @@ ScrollTrigger.create({ trigger: "#finale", start: "top 55%",
       <div class="sm-face sm-back-face">
         <button class="sm-close" aria-label="close">✕</button>
         ${EMOJIS.map(e => `<span class="sm-emo">${e}</span>`).join('')}
-        <div class="sm-msg">${SECRET_MSG.map(t => `<p>${t}</p>`).join('')}<p class="sign">— DIDA</p></div>
+        <div class="sm-msg">${SECRET_MSG.map(t => `<p>${t}</p>`).join('')}<p class="sign">— من شخص مجهول 🤫</p></div>
       </div></div>`;
   document.body.append(back, card);
   const inner = card.querySelector('.sm-inner'), emos = [...card.querySelectorAll('.sm-emo')];
